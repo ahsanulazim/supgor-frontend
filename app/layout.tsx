@@ -1,15 +1,28 @@
-import { Geist, Geist_Mono, Figtree } from "next/font/google"
+import { TikTok_Sans, Barlow_Condensed } from "next/font/google"
 
 import "./globals.css"
-import { ThemeProvider } from "@/components/theme-provider"
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils"
+import { Metadata } from "next"
+import TopSlider from "@/components/layout/TopSlider"
+import Navbar from "@/components/layout/Navbar"
+import Footer from "@/components/layout/Footer"
+import { Separator } from "@/components/ui/separator"
+import Category from "@/components/layout/Category"
 
-const figtree = Figtree({subsets:['latin'],variable:'--font-sans'})
-
-const fontMono = Geist_Mono({
+const tiktokSans = TikTok_Sans({
   subsets: ["latin"],
-  variable: "--font-mono",
+  variable: "--font-tiktok-sans",
 })
+const barlowCondensed = Barlow_Condensed({
+  subsets: ["latin"],
+  weight: ["400"],
+  variable: "--font-barlow-condensed",
+})
+
+export const metadata: Metadata = {
+  title: "Supgor | Best Grocery Store in Bangladesh",
+  description: "Grocery Store in Bangladesh",
+}
 
 export default function RootLayout({
   children,
@@ -20,10 +33,28 @@ export default function RootLayout({
     <html
       lang="en"
       suppressHydrationWarning
-      className={cn("antialiased", fontMono.variable, "font-sans", figtree.variable)}
+      className={cn(
+        "antialiased",
+        tiktokSans.variable,
+        "font-tiktok-sans",
+        barlowCondensed.variable
+      )}
     >
       <body>
-        <ThemeProvider>{children}</ThemeProvider>
+        <header>
+          <section className="bg-primary-foreground">
+            <TopSlider />
+          </section>
+          <nav>
+            <Navbar />
+          </nav>
+          <Separator />
+          <nav>
+            <Category />
+          </nav>
+        </header>
+        <main className="min-h-dvh">{children}</main>
+        <Footer />
       </body>
     </html>
   )
