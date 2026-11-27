@@ -52,6 +52,7 @@ export default function RootLayout({
           <nav>
             <Category />
           </nav>
+          <Separator />
         </header>
         <main className="min-h-dvh">{children}</main>
         <Footer />

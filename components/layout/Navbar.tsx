@@ -9,17 +9,20 @@ import {
   LuUser,
 } from "react-icons/lu"
 import { Button } from "../ui/button"
+import Link from "next/link"
 
 const Navbar = () => {
   return (
     <div className="mx-auto flex w-full max-w-360 items-center gap-10 p-5">
       <div>
-        <Image
-          src="/assets/logo-dark-2.png"
-          alt="logo"
-          width={167}
-          height={29}
-        />
+        <Link href="/">
+          <Image
+            src="/assets/logo-dark-2.png"
+            alt="logo"
+            width={167}
+            height={29}
+          />
+        </Link>
       </div>
       <div className="flex-1">
         <InputGroup className="h-12 w-full">
@@ -33,9 +36,11 @@ const Navbar = () => {
         </InputGroup>
       </div>
       <div className="space-x-2">
-        <Button variant="reverse" size="icon-xl">
-          <LuUser />
-        </Button>
+        <Link href="/login">
+          <Button variant="reverse" size="icon-xl">
+            <LuUser />
+          </Button>
+        </Link>
         <Button variant="outline" size="icon-xl">
           <LuHeart />
         </Button>
