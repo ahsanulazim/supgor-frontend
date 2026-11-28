@@ -147,3 +147,17 @@
   height: 100%;
   object-fit: cover;
 }
+
+/* Dock Css */
+
+.dock {
+  @apply relative flex transition-all *:flex *:flex-1 *:cursor-pointer *:flex-col *:items-center *:justify-center *:p-3 *:hover:opacity-60;
+}
+
+.dock span {
+  @apply text-xs;
+}
+
+.dock svg {
+  @apply text-xl;
+}

@@ -3,11 +3,10 @@ import { TikTok_Sans, Barlow_Condensed } from "next/font/google"
 import "./globals.css"
 import { cn } from "@/lib/utils"
 import { Metadata } from "next"
-import TopSlider from "@/components/layout/TopSlider"
-import Navbar from "@/components/layout/Navbar"
 import Footer from "@/components/layout/Footer"
-import { Separator } from "@/components/ui/separator"
-import Category from "@/components/layout/Category"
+import Dock from "@/components/layout/Dock"
+import { TooltipProvider } from "@/components/ui/tooltip"
+import Header from "@/components/layout/Header"
 
 const tiktokSans = TikTok_Sans({
   subsets: ["latin"],
@@ -41,21 +40,14 @@ export default function RootLayout({
       )}
     >
       <body>
-        <header>
-          <section className="bg-primary-foreground">
-            <TopSlider />
-          </section>
-          <nav>
-            <Navbar />
-          </nav>
-          <Separator />
-          <nav>
-            <Category />
-          </nav>
-          <Separator />
-        </header>
-        <main className="min-h-dvh">{children}</main>
-        <Footer />
+        <TooltipProvider>
+          <Header>
+            <main className="min-h-dvh">{children}</main>
+
+            <Footer />
+            <Dock />
+          </Header>
+        </TooltipProvider>
       </body>
     </html>
   )
