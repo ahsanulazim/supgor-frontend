@@ -10,18 +10,17 @@ const Header = ({ children }: { children: React.ReactNode }) => {
     <SidebarProvider>
       <AppSidebar collapsible="offcanvas" />
       <SidebarInset>
-        <header>
-          <section className="bg-primary-foreground">
-            <TopSlider />
-          </section>
-          <nav>
-            <Navbar />
-          </nav>
-          <nav className="max-lg:hidden">
-            <Category />
-          </nav>
-          <Separator />
-        </header>
+        <section className="bg-primary-foreground">
+          <TopSlider />
+        </section>
+        <nav className="sticky top-0 z-50 bg-white">
+          <Navbar />
+        </nav>
+        <nav className="max-lg:hidden">
+          <Category />
+        </nav>
+        <Separator />
+
         {children}
       </SidebarInset>
     </SidebarProvider>

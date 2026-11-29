@@ -149,6 +149,10 @@
   object-fit: cover;
 }
 
+.hero-swiper .swiper-pagination-bullet-active {
+  @apply bg-primary-foreground;
+}
+
 /* Dock Css */
 
 .dock {

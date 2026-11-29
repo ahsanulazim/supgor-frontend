@@ -4,7 +4,7 @@ import NavLink from "../ui/NavLink"
 
 const Dock = () => {
   return (
-    <div className="sticky bottom-0 bg-primary-foreground text-primary lg:hidden">
+    <div className="sticky bottom-0 z-50 bg-primary-foreground text-primary lg:hidden">
       <Separator />
       <div className="dock">
         <NavLink href="/" className="dock-active">

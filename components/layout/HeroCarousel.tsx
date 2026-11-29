@@ -14,7 +14,11 @@ import { Button } from "../ui/button"
 
 const HeroCarousel = () => {
   return (
-    <Swiper pagination={true} modules={[Pagination]} className="mySwiper">
+    <Swiper
+      pagination={true}
+      modules={[Pagination]}
+      className="mySwiper hero-swiper"
+    >
       {sliders.map((slider) => (
         <SwiperSlide key={slider.id}>
           <div className="relative">
