@@ -13,13 +13,15 @@ const Header = ({ children }: { children: React.ReactNode }) => {
         <section className="bg-primary-foreground">
           <TopSlider />
         </section>
-        <nav className="sticky top-0 z-50 bg-white">
-          <Navbar />
-        </nav>
-        <nav className="max-lg:hidden">
-          <Category />
-        </nav>
-        <Separator />
+        <header className="sticky top-0 z-50 bg-white">
+          <nav>
+            <Navbar />
+          </nav>
+          <nav className="max-lg:hidden">
+            <Category />
+          </nav>
+          <Separator />
+        </header>
 
         {children}
       </SidebarInset>
