@@ -1,3 +1,11 @@
+import HeroCarousel from "@/components/layout/HeroCarousel"
+
 export default function Page() {
-  return <div>Homepage</div>
+  return (
+    <>
+      <section>
+        <HeroCarousel />
+      </section>
+    </>
+  )
 }
