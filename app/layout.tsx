@@ -21,6 +21,9 @@ const barlowCondensed = Barlow_Condensed({
 export const metadata: Metadata = {
   title: "Supgor | Best Grocery Store in Bangladesh",
   description: "Grocery Store in Bangladesh",
+  icons: {
+    icon: "/assets/favicon.png",
+  },
 }
 
 export default function RootLayout({
