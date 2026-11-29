@@ -4,10 +4,11 @@ import { ButtonGroup } from "../ui/button-group"
 import { Field } from "../ui/field"
 import { Input } from "../ui/input"
 import { Separator } from "../ui/separator"
+import Section from "./Section"
 
 const Footer = () => {
   return (
-    <footer className="border-t border-t-neutral-300 bg-neutral-100">
+    <footer className="border-t border-t-neutral-200 bg-neutral-100">
       <section className="mx-auto flex max-w-360 justify-between gap-10 px-5 py-10 max-md:flex-col md:items-center md:gap-5">
         <div className="flex-1/2">
           <h2 className="text-2xl font-bold text-slate-700 lg:text-3xl">
@@ -117,6 +118,48 @@ const Footer = () => {
           </div>
         </div>
       </section>
+      <Separator className="mx-auto max-w-360 px-5" />
+      <Section className="flex items-center justify-between gap-5 py-5 max-[860px]:flex-col-reverse">
+        <div>
+          <p className="text-xs max-[860px]:text-center">
+            Copyright {new Date().getFullYear()} © Supgor Grocery Store. All
+            right reserved. Made with ❤️ by{" "}
+            <a
+              href="http://wa.me/+8801869966275"
+              className="font-bold text-primary"
+            >
+              Ahsanul Azim Plabon
+            </a>{" "}
+            .
+          </p>
+        </div>
+        <div className="flex flex-wrap items-center gap-5 max-[860px]:justify-center">
+          <Image
+            src="/assets/footer-icons/payment-1-2.svg"
+            alt="payment-icon"
+            width={24}
+            height={15}
+          />
+          <Image
+            src="/assets/footer-icons/payment2-2.svg"
+            alt="payment-icon"
+            width={36}
+            height={15}
+          />
+          <Image
+            src="/assets/footer-icons/payment3-1-2.svg"
+            alt="payment-icon"
+            width={53}
+            height={15}
+          />
+          <Image
+            src="/assets/footer-icons/payment4-2.svg"
+            alt="payment-icon"
+            width={41}
+            height={15}
+          />
+        </div>
+      </Section>
     </footer>
   )
 }
