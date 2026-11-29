@@ -29,13 +29,13 @@ const Footer = () => {
                   required
                   id="input-button-group"
                   placeholder="Enter Your Email Address"
-                  className="placeholder:text-sm sm:h-12"
+                  className="bg-white placeholder:text-sm sm:h-12"
                 />
                 <Button type="submit" className="sm:h-12">
                   Subscribe
                 </Button>
               </ButtonGroup>
-              <p className="text-xs opacity-70 lg:text-sm">
+              <p className="text-xs font-semibold">
                 By subscribing you agree to our Terms & Conditions and Privacy &
                 Cookies Policy .
               </p>

@@ -11,7 +11,6 @@ interface NavLinkProps {
 
 const NavLink = ({ children, href, className }: NavLinkProps) => {
   const pathname = usePathname()
-  console.log(pathname)
 
   return (
     <Link href={href} className={`${className}`}>
